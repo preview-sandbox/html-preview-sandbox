@@ -7,6 +7,10 @@ phase the public API may change between minor versions.
 
 ## [Unreleased]
 
+### Added
+
+- Added a Playground guide for checking an external link handoff and its destination.
+
 ## [0.4.0] - 2026-11-19
 
 ### Added

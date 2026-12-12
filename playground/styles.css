@@ -552,3 +552,35 @@ code {
     width: 100%;
   }
 }
+
+.guide-page {
+  overflow: auto;
+}
+
+.guide-page main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  line-height: 1.6;
+}
+
+.guide-page h1 {
+  margin: 16px 0 8px;
+}
+
+.guide-page h2 {
+  margin-top: 24px;
+}
+
+.guide-page p,
+.guide-page code {
+  font-size: inherit;
+}
+
+.guide-page ol {
+  padding-inline-start: 24px;
+}
+
+.guide-page a {
+  color: var(--blue);
+}
