@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Use the html-preview-sandbox Playground to check a link handoff, then verify the destination separately.">
+    <title>Test external links | html-preview-sandbox</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body class="guide-page">
+    <main>
+      <nav aria-label="Playground"><a href="./">Back to the Playground</a></nav>
+      <h1>Test external links</h1>
+      <p>The Playground records external link handoffs in the Inspector. The log shows which URL the preview passed to the host so you can check that step separately from loading the destination.</p>
+
+      <h2>Check the handoff</h2>
+      <ol>
+        <li>Select the <strong>report</strong> sample in the Playground. Wait for the Inspector to show <strong>rendered</strong>.</li>
+        <li>In <strong>Preview</strong>, choose <strong>Open source report</strong>.</li>
+        <li>In the Inspector, check <strong>External requests</strong> for a <code>link</code> row containing <code>https://example.com/report</code>. The report should still be visible in the preview.</li>
+      </ol>
+      <p>The sample URL is a placeholder. In your application, use a known test URL and assert that your <code>onOpenExternal</code> handler receives the expected URL. The host decides what to do after receiving it. See the <a href="https://github.com/preview-sandbox/html-preview-sandbox/blob/main/docs/INTEGRATION.md#external-links">integration guide</a> for handler setup.</p>
+
+      <h2>Check the destination</h2>
+      <p>Open your trusted test URL as a top-level page in a fresh Chrome profile. Verify the final URL and the page a signed-out visitor sees. If the workflow requires sign-in, use a dedicated test account and repeat the check. For recurring remote checks, a <a href="https://cloudbrowser.tv/virtual-browser#virtual-browser-profile" rel="external">virtual browser with a separate test profile</a> can keep that login available between runs.</p>
+    </main>
+  </body>
+</html>
